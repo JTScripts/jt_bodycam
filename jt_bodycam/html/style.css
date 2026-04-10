@@ -1,0 +1,79 @@
+#bodycam {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    padding: 12px 18px;
+    background: rgba(0,0,0,0.65);
+    color: white;
+    font-family: Arial, sans-serif;
+    border-radius: 6px;
+    display: none;
+    align-items: center;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#toprow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#rec {
+    color: red;
+    font-weight: bold;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+#datetime {
+    opacity: 0.85;
+    font-size: 14px;
+}
+
+#unitInputBox {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#unitWindow {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+    width: 260px;
+}
+
+#unitInput {
+    width: 80%;
+    padding: 8px;
+    font-size: 18px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+    text-align: center;
+}
+
+#unitConfirm {
+    margin-top: 12px;
+    padding: 8px 20px;
+    background: #3a8bff;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
